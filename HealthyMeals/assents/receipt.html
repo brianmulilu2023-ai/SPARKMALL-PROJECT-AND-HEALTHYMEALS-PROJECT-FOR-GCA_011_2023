@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Receipt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Order Receipt</h2>
+<p>Date: <span id="receiptDate"></span></p>
+
+<table border="1" width="80%" align="center">
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Qty</th>
+      <th>Total (Ksh)</th>
+    </tr>
+  </thead>
+  <tbody id="receiptBody"></tbody>
+</table>
+
+<h3>Total Paid: Ksh <span id="receiptTotal"></span></h3>
+
+<button onclick="goHome()">Back Home</button>
+
+<script>
+let items = JSON.parse(localStorage.getItem("receiptItems"));
+let total = localStorage.getItem("receiptTotal");
+let date = localStorage.getItem("receiptDate");
+
+if (!items || items.length === 0) {
+  document.body.innerHTML = "<h2>No receipt data found.</h2>";
+} else {
+  document.getElementById("receiptDate").textContent = date;
+  document.getElementById("receiptTotal").textContent = total;
+
+  let body = document.getElementById("receiptBody");
+
+  items.forEach(item => {
+    let row = document.createElement("tr");
+    row.innerHTML = `
+      <td>${item.name}</td>
+      <td>${item.qty}</td>
+      <td>${item.itemTotal}</td>
+    `;
+    body.appendChild(row);
+  });
+}
+
+function goHome() {
+  localStorage.clear();
+  window.location.href = "menu.html";
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

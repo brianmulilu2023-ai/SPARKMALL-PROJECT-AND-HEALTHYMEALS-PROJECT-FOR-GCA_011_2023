@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - HealthyMeals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header-left">
+    <div class="logo">HealthyMeals</div>
+  </div>
+
+  <div class="header-center">
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <div class="header-right">
+    <button class="signin-btn" onclick="logout()">Sign Out</button>
+  </div>
+</header>
+
+
+<section class="menu-section" style="padding: 40px;">
+  <h2>Our Menu</h2>
+
+  <div class="meal">
+    <img src="C:\HealthyMeals\assents\download (12).jpg" alt="Chicken Salad">
+    <h3>Grilled Chicken Salad</h3>
+    <p>Ksh 450</p>
+
+    <div class="qty-box">
+      <button onclick="changeQty('chicken', -1)">-</button>
+      <span id="chickenQty">1</span>
+      <button onclick="changeQty('chicken', 1)">+</button>
+    </div>
+
+    <button onclick="addToCartWithQty('Chicken Salad', 450, 'chicken')">
+      Add to Cart
+    </button>
+  </div>
+
+  <div class="meal">
+    <img src="C:\HealthyMeals\assents\Best Smoothie Recipes for Weight Loss.jpg" alt="Fruit Smoothie">
+    <h3>Fruit Smoothie</h3>
+    <p>Ksh 300</p>
+
+    <div class="qty-box">
+      <button onclick="changeQty('smoothie', -1)">-</button>
+      <span id="smoothieQty">1</span>
+      <button onclick="changeQty('smoothie', 1)">+</button>
+    </div>
+
+    <button onclick="addToCartWithQty('Fruit Smoothie', 300, 'smoothie')">
+      Add to Cart
+    </button>
+  </div>
+
+  <div class="meal">
+    <img src="C:\HealthyMeals\assents\Mediterranean Veggie Bowls_ The Ultimate Healthy Delight.jpg" alt="Vegetable Bowl">
+    <h3>Vegetable Bowl</h3>
+    <p>Ksh 350</p>
+
+    <div class="qty-box">
+      <button onclick="changeQty('vegbowl', -1)">−</button>
+      <span id="vegbowlQty">1</span>
+      <button onclick="changeQty('vegbowl', 1)">+</button>
+    </div>
+
+    <button onclick="addToCartWithQty('Vegetable Bowl', 350, 'vegbowl')">
+      Add to Cart
+    </button>
+  </div>
+
+  <hr>
+
+
+  <h2>🛒 Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3>Total: Ksh <span id="total">0</span></h3>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

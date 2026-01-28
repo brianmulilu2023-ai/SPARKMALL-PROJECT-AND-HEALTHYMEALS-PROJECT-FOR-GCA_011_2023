@@ -1,0 +1,255 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.login-body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #89BF36;
+
+}
+
+.login-container{
+    background-color: white;
+    padding: 30px;
+    width: 320px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+input{
+    width:100%;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+.btn-login{
+    width:100%;
+    padding: 10px;
+    background-color: #3F5902;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+#error{
+    color: red;
+    margin-top: 10px;
+}
+
+.header{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #3F5902;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.header-left.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.header-center{
+    display: flex;
+    justify-content: center;
+}
+
+.header-center .nav-links a{
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header-center .nav--links a:hover{
+    color: #4A4C59;
+}
+
+.header-right{
+    margin-left: 20px;
+}
+
+.header-right .signin-btn{
+    background-color: #4A4C59;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-right .signin-btn:hover{
+    background-color: #89BF36;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: #89BF36;
+    color: #ffffff;
+
+}
+
+.hero-text{
+    max-width: 50%;
+}
+
+h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+
+}
+
+.explore-btn{
+    padding: 10px 15px;
+    background-color: #4A4C59;
+    color: white;
+    border: none;
+    margin-top: 20px;
+
+}
+
+img{
+    width:350px;
+    border-radius: 20px;
+    transform: rotate(-90deg);
+    transition: transform 0.5s ease;
+    box-shadow: 20px 15px 35px rgba(0,0,0,0.3)
+}
+
+.footer{
+    display:flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color:#3F5902;
+    color: #ffffff;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    padding: 80px 40px;
+}
+
+.menu-section{
+    background-color: #89BF36;
+}
+
+.about--section{
+    background-color: #3F5902;
+}
+
+.contact-section{
+    background-color: #3F5902;
+}
+
+.meal img {
+    width: 100%;
+    max-width: 200px;  
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 10px auto;  
+  }
+  
+  .meal img {
+    transform: rotate(-6deg);
+  }
+
+  .meal img {
+    box-shadow: 8px 6px 12px rgba(0,0,0,0.3);
+  }
+
+  .meal {
+    background: #f3f3f3;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;  
+  }
+  
+
+  .qty-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+  }
+  
+  .qty-box button {
+    padding: 5px 10px;
+    font-size: 16px;
+    border: none;
+    background: green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background:#4A4C59;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+
+  .receipt-box {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  .receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  .receipt-table th, .receipt-table td {
+    border-bottom: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  .total-line {
+    text-align: right;
+    margin-top: 15px;
+  }
+  
+  
+  
+  
+
+  
